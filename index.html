@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>HTML Lucu-lucuan</title>
+	<style>
+		body {
+			background: #ffe4e1;
+			font-family: 'Comic Sans MS', cursive, sans-serif;
+			text-align: center;
+		}
+		.joke {
+			margin: 50px auto;
+			padding: 30px;
+			background: #fff8dc;
+			border-radius: 20px;
+			box-shadow: 0 0 10px #ffb6c1;
+			max-width: 400px;
+		}
+		.emoji {
+			font-size: 3em;
+		}
+		button {
+			background: #ffb6c1;
+			border: none;
+			padding: 10px 20px;
+			border-radius: 10px;
+			font-size: 1em;
+			cursor: pointer;
+			margin-top: 20px;
+		}
+		button:hover {
+			background: #ff69b4;
+			color: #fff;
+		}
+	</style>
+</head>
+<body>
+	<div class="joke">
+		<div class="emoji">😂🤣😜</div>
+		<h2>Selamat Datang di HTML Lucu-lucuan!</h2>
+		<p id="joke-text">Kenapa ayam nyebrang jalan? Karena dia mau ke seberang! 🐔</p>
+		<button onclick="gantiJoke()">Ganti Joke</button>
+	</div>
+	<script>
+		const jokes = [
+			"Kenapa komputer suka ngantuk? Karena sering sleep! 😴",
+			"Kenapa kucing suka main laptop? Karena ada mouse-nya! 🐭",
+			"Kenapa programmer nggak pernah tersesat? Karena selalu pakai path yang benar! 🗺️",
+			"Kenapa HTML nggak pernah galau? Karena selalu punya tag penutup! 💔",
+			"Kenapa JavaScript suka bercanda? Karena suka asynchronous! 😂"
+		];
+		function gantiJoke() {
+			const idx = Math.floor(Math.random() * jokes.length);
+			document.getElementById('joke-text').innerText = jokes[idx];
+		}
+	</script>
+</body>
+</html>
